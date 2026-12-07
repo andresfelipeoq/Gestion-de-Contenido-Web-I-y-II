@@ -1,5 +1,7 @@
 # Gestión de Contenido Web I y II
 
+https://andresfelipeoq.github.io/Gestion-de-Contenido-Web-I-y-II/
+
 Sitio web dinámico y responsive con dos sesiones de formación sobre sistemas de gestión de contenido (CMS) y WordPress.
 
 - **Sesión 1: Gestión de Contenido Web I.** Introducción a los CMS, instalación y configuración básica, gestión de contenidos, personalización inicial, plugins esenciales y buenas prácticas.
