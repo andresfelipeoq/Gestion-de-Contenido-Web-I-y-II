@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gestión de Contenido Web I y II: dos sesiones sobre CMS, WordPress, plantillas, plugins, seguridad e integraciones, con el docente Andres Felipe Osorio Quintero.">
+<title>Gestión de Contenido Web I y II</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#inicio"><span class="brand-mark">GC</span><span>Gestión de Contenido Web</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav" class="nav"><a href="#inicio">Inicio</a><a href="#sesiones">Sesiones</a><a href="#docente">Docente</a></nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="eyebrow">Programa de formación en CMS y WordPress</p>
+    <h1>Gestión de Contenido Web <span class="grad-text">I y II</span></h1>
+    <p class="lead">Dos sesiones completas para pasar de instalar tu primer CMS a personalizar plantillas, integrar plugins, proteger usuarios y conectar tu sitio con servicios externos, con una visión puesta en 2027 y los años siguientes.</p>
+    <div class="course-cards">
+      <button class="course-card" data-course="c1"><span class="cc-tag">Sesión 1</span><strong>Gestión de Contenido Web I</strong><small>Fundamentos, instalación, contenidos, personalización y plugins esenciales</small><span class="cc-go">Ver módulos</span></button>
+      <button class="course-card alt" data-course="c2"><span class="cc-tag">Sesión 2</span><strong>Gestión de Contenido Web II</strong><small>Plantillas, temas, plugins avanzados, seguridad e integraciones</small><span class="cc-go">Ver módulos</span></button>
+    </div>
+    <div class="hero-actions"><a class="btn btn-primary" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">Visita mis cursos completos</a></div>
+    <ul class="stats">
+      <li><strong data-count="2">0</strong><span>Sesiones</span></li>
+      <li><strong data-count="10">0</strong><span>Módulos</span></li>
+      <li><strong data-count="34">0</strong><span>Temas</span></li>
+      <li><strong data-count="10">0</strong><span>Laboratorios</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="sesiones">
+  <div class="container">
+    <h2 class="section-title">Sesiones del programa</h2>
+    <p class="section-sub">Elige la sesión y pulsa cada módulo para desplegar sus temas, explicaciones y laboratorios interactivos.</p>
+    <div class="session-tabs" role="tablist">
+      <button class="session-tab" id="tab-c1" role="tab" data-course="c1">Sesión 1: Gestión de Contenido Web I</button>
+      <button class="session-tab" id="tab-c2" role="tab" data-course="c2">Sesión 2: Gestión de Contenido Web II</button>
+    </div>
+
+    <div id="course-c1" role="tabpanel">
+      <div class="toolbar"><div class="progress-wrap"><div class="progress-label"><span>Progreso de la sesión 1</span><span id="pt-c1">0 de 5 módulos</span></div><div class="bar"><div class="bar-fill" id="pb-c1"></div></div></div><button class="btn btn-small" id="all-c1">Expandir todos</button></div>
+      <div id="modules-c1" class="modules"></div>
+    </div>
+    <div id="course-c2" role="tabpanel" hidden>
+      <div class="toolbar"><div class="progress-wrap"><div class="progress-label"><span>Progreso de la sesión 2</span><span id="pt-c2">0 de 5 módulos</span></div><div class="bar"><div class="bar-fill" id="pb-c2"></div></div></div><button class="btn btn-small" id="all-c2">Expandir todos</button></div>
+      <div id="modules-c2" class="modules"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="docente">
+  <div class="container teacher">
+    <div class="avatar" aria-hidden="true">AO</div>
+    <div>
+      <h2 class="section-title left">Tu docente</h2>
+      <h3>Andres Felipe Osorio Quintero</h3>
+      <p>Ingeniero de Software y docente. Comparte cursos prácticos y completos de tecnología en su canal de YouTube para que cualquier persona pueda aprender a construir para la web.</p>
+      <a class="btn btn-primary" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">Visita mis cursos completos</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p>Gestión de Contenido Web I y II &middot; Docente: Ingeniero de Software Andres Felipe Osorio Quintero</p>
+  <a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">youtube.com/@TecnicosUdeCaldas</a>
+</footer>
+<button class="to-top" id="toTop" aria-label="Volver arriba">&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
